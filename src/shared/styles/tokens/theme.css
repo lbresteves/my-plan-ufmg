@@ -1,0 +1,51 @@
+/* Exposes the semantic tokens as Tailwind classes (bg-brand, text-muted-foreground…) */
+@theme inline {
+  --font-sans: 'Ubuntu Sans Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-soft-foreground: var(--brand-soft-foreground);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-arrow: var(--arrow);
+  --color-destructive: var(--destructive);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-success: var(--success);
+
+  --color-kind-required: var(--kind-required);
+  --color-kind-elective: var(--kind-elective);
+  --color-kind-extra: var(--kind-extra);
+  --color-kind-humanities: var(--kind-humanities);
+  --color-kind-extracurricular: var(--kind-extracurricular);
+  --color-tone-high: var(--tone-high);
+  --color-tone-passed: var(--tone-passed);
+  --color-tone-failed: var(--tone-failed);
+  --color-tone-exempt: var(--tone-exempt);
+  --color-tone-planned: var(--tone-planned);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 20px;
+  --radius-3xl: 28px;
+}

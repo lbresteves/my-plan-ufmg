@@ -1,0 +1,264 @@
+﻿codigo;nome;horas;grupo;periodo_sugerido;pre_requisitos;extensao;tipo;repetivel
+DCC203;Programação e Desenvolvimento de Software I;60;obrigatorias;1;nenhum;nao;disciplina;nao
+ELE630;Introdução à Engenharia de Sistemas;30;obrigatorias;1;nenhum;sim;disciplina;nao
+MAT001;Cálculo Diferencial e Integral I;90;obrigatorias;1;nenhum;nao;disciplina;nao
+MAT038;Geometria Analítica e Álgebra Linear;60;obrigatorias;1;nenhum;nao;disciplina;nao
+QUI628;Química Geral;60;obrigatorias;1;nenhum;nao;disciplina;nao
+DCC204;Programação e Desenvolvimento de Software II;60;obrigatorias;2;DCC203;nao;disciplina;nao
+DCC217;Matemática Discreta para Engenharia;60;obrigatorias;2;nenhum;nao;disciplina;nao
+ELT124;Sistemas Digitais;60;obrigatorias;2;nenhum;nao;disciplina;nao
+FIS065;Fundamentos de Mecânica;60;obrigatorias;2;nenhum;nao;disciplina;nao
+MAT039;Cálculo Diferencial e Integral II;60;obrigatorias;2;MAT001 MAT038;nao;disciplina;nao
+DCC205;Estruturas de Dados;60;obrigatorias;3;DCC204;nao;disciplina;nao
+ELE064;Análise de Circuitos Elétricos I;30;obrigatorias;3;MAT001;nao;disciplina;nao
+ELT029;Laboratório de Sistemas Digitais;30;obrigatorias;3;ELT124;nao;disciplina;nao
+EST773;Fundamentos de Estatística e Ciência dos Dados;60;obrigatorias;3;MAT001;nao;disciplina;nao
+FIS069;Fundamentos de Eletromagnetismo;60;obrigatorias;3;FIS065 MAT039;nao;disciplina;nao
+MAT040;Equações Diferenciais C;60;obrigatorias;3;MAT039;nao;disciplina;nao
+ELE065;Análise de Circuitos Elétricos II;30;obrigatorias;4;MAT040 ELE064;nao;disciplina;nao
+ELE631;Análise, Projeto e Programação Orientados a Objetos;60;obrigatorias;4;DCC204;nao;disciplina;nao
+ELE632;Processos e Métodos em Engenharia de Sistemas;60;obrigatorias;4;nenhum;sim;disciplina;nao
+ESA019;Ciências do Ambiente;30;obrigatorias;4;nenhum;nao;disciplina;nao
+FIS086;Fundamentos de Oscilações, Ondas e Óptica;60;obrigatorias;4;FIS069;nao;disciplina;nao
+MAT002;Cálculo Diferencial e Integral III;60;obrigatorias;4;MAT039;nao;disciplina;nao
+EEE048;Fundamentos de Inteligência Artificial;60;obrigatorias;5;nenhum;nao;disciplina;nao
+ELE028;Laboratório de Circuitos Elétricos I;30;obrigatorias;5;ELE064 FIS069;nao;disciplina;nao
+ELE082;Pesquisa Operacional;60;obrigatorias;5;MAT040;nao;disciplina;nao
+ELT136;Fundamentos de Sistemas Dinâmicos e Controle;60;obrigatorias;5;MAT040;nao;disciplina;nao
+EMT122;Introdução à Ciência dos Materiais;30;obrigatorias;5;nenhum;nao;disciplina;nao
+DCC011;Introdução a Banco de Dados;60;obrigatorias;6;DCC204;nao;disciplina;nao
+ELE077;Otimização Não Linear;30;obrigatorias;6;MAT040;nao;disciplina;nao
+ELT084;Dispositivos e Circuitos Eletrônicos Básicos;60;obrigatorias;6;ELE065;nao;disciplina;nao
+ELT123;Arquitetura e Organização de Computadores;60;obrigatorias;6;ELT124;nao;disciplina;nao
+FIS152;Fundamentos de Mecânica dos Fluidos e Termodinâmica;30;obrigatorias;6;FIS065 MAT001;nao;disciplina;nao
+EEE046;Sistemas a Eventos Discretos;60;obrigatorias;7;ELT124;nao;disciplina;nao
+EEE049;Aprendizado de Máquina;60;obrigatorias;7;nenhum;nao;disciplina;nao
+EEE050;Modelagem e Simulação Multifísica;60;obrigatorias;7;MAT040 FIS152 FIS069;nao;disciplina;nao
+ELE088;Teoria da Decisão;30;obrigatorias;7;nenhum;nao;disciplina;nao
+ELE633;Laboratório de Sistemas I;60;obrigatorias;7;ELE631;sim;disciplina;nao
+ELT080;Laboratório de Circuitos Eletrônicos e Projetos;30;obrigatorias;7;ELT084;nao;disciplina;nao
+DCC218;Introdução a Sistemas Computacionais;60;obrigatorias;8;DCC204;nao;disciplina;nao
+EEE017;Confiabilidade de Sistemas;60;obrigatorias;8;EST773;nao;disciplina;nao
+ELE634;Laboratório de Sistemas II;60;obrigatorias;8;ELE633;sim;disciplina;nao
+EEE051;Laboratório de Gerenciamento de Sistemas;60;obrigatorias;9;nenhum;sim;disciplina;nao
+ELE635;Laboratório de Sistemas III;60;obrigatorias;9;ELT080 EEE046 ELT123 ELE634 ELT029;sim;disciplina;nao
+EEE052;Trabalho de Conclusão de Curso I;90;obrigatorias;10;nenhum;nao;projeto;nao
+EEE053;Trabalho de Conclusão de Curso II;90;obrigatorias;11;EEE052;nao;projeto;nao
+EEE054;Estágio Supervisionado em Engenharia de Sistemas;165;estagio;12;nenhum;nao;estagio;nao
+DCC024;Linguagens de Programacao;60;optativas;;DCC205;nao;disciplina;nao
+DCC029;Processamentos Digital de Imagens;60;optativas;;DCC204 ELT136;nao;disciplina;nao
+DCC041;Introdução à Robótica;60;optativas;;DCC204 ELT136;nao;disciplina;nao
+DCC042;Robótica Móvel;60;optativas;;DCC204 ELT136;nao;disciplina;nao
+DCC043;Visao Computacional;60;optativas;;DCC204 ELT136;nao;disciplina;nao
+DCC057;Mineracao de Dados;60;optativas;;nenhum;nao;disciplina;nao
+DCC129;Fundamentos da Teoria da Computação;60;optativas;;nenhum;nao;disciplina;nao
+DCC189;Armazéns de Dados;60;optativas;;nenhum;nao;disciplina;nao
+DCC192;Desenvolvimento de Jogos Digitais;60;optativas;;nenhum;nao;disciplina;nao
+DCC194;Interação Humano-Computador;60;optativas;;nenhum;nao;disciplina;nao
+DCC196;Modelagem de Processos de Negocio;60;optativas;;nenhum;nao;disciplina;nao
+DCC206;Algoritmos I;60;optativas;;DCC205 DCC217;nao;disciplina;nao
+DCC207;Algoritmos II;60;optativas;;DCC206;nao;disciplina;nao
+DCC212;Introdução à Ciência dos Dados;60;optativas;;EST773 MAT001 DCC217;nao;disciplina;nao
+EEE006;Tecnologia Dispositivos Semicondutores;60;optativas;;ELT084 ELT123;nao;disciplina;nao
+EEE024;Fundamentos de Energia Alternativa;30;optativas;;ELE638;nao;disciplina;nao
+EEE025;Instrumentação Biomédica;60;optativas;;ELT084;nao;disciplina;nao
+EEE027;Projeto de Sistemas VLSI;60;optativas;;ELT084 ELT123;nao;disciplina;nao
+EEE055;Projeto de Sistemas Embarcados;60;optativas;;ELT084 ELT123;nao;disciplina;nao
+EEE056;Laboratório de Robótica Móvel;60;optativas;;ELE041;nao;disciplina;nao
+EES172;Segurança Contra Incêndios em Edifícios;60;optativas;;nenhum;nao;disciplina;nao
+ELE001;Eletromagnetismo;60;optativas;;MAT040 FIS069;nao;disciplina;nao
+ELE033;Circuitos Polifásicos e Magnéticos;60;optativas;;ELE065 ELE001;nao;disciplina;nao
+ELE041;Manipuladores Robóticos;60;optativas;;ELT136;nao;disciplina;nao
+ELE043;Compatibilidade Eletromagnética;60;optativas;;nenhum;nao;disciplina;nao
+ELE045;Geração de Energia Elétrica;60;optativas;;nenhum;nao;disciplina;nao
+ELE046;Qualidade da Energia Elétrica;45;optativas;;nenhum;nao;disciplina;nao
+ELE049;Análise de Sistemas Elétricos Potência;60;optativas;;nenhum;nao;disciplina;nao
+ELE051;Automação de Sistemas Elétricos Potência;45;optativas;;nenhum;nao;disciplina;nao
+ELE055;Planejamento de Sist. Energia Elétrica;45;optativas;;nenhum;nao;disciplina;nao
+ELE057;Superv.E Contr.De Sist.De Energ.Elétrica;45;optativas;;nenhum;nao;disciplina;nao
+ELE059;Fundamentos de Engenharia Biomédica;60;optativas;;nenhum;nao;disciplina;nao
+ELE061;Desenho Técnico;60;optativas;;nenhum;nao;disciplina;nao
+ELE062;Distribuição de Energia Elétrica;45;optativas;;nenhum;nao;disciplina;nao
+ELE164;Fundamentos e Aplicações de Sistemas Ópticos;60;optativas;;FIS086 ELT084;nao;disciplina;nao
+ELE636;Veículos Elétricos e Híbridos;60;optativas;;ELE638;nao;disciplina;nao
+ELE637;Pensamento Sistêmico em Engenharia;30;optativas;5;nenhum;nao;disciplina;nao
+ELE638;Conversores Eletromecânicos;60;optativas;;ELE065 ELT136;nao;disciplina;nao
+ELE639;Processamento Digital de Sinais;60;optativas;;ELT136;nao;disciplina;nao
+ELE640;Processamentos Digital de Imagens;60;optativas;;ELT136;nao;disciplina;nao
+ELE641;Engenharia de Reabilitação e Tecnol. Assistivas;60;optativas;;nenhum;nao;disciplina;nao
+ELT008;Informática Industrial;60;optativas;;ELT124;nao;disciplina;nao
+ELT011;Sistemas Distribuídos para Automação;30;optativas;;ELT127;nao;disciplina;nao
+ELT014;Laboratório de Controle e Automação I;60;optativas;;ELT136;nao;disciplina;nao
+ELT016;Técnicas de Modelagem de Sist. Dinâmicos;30;optativas;;ELT029;nao;disciplina;nao
+ELT058;Int.Ao Controle Estatístico de Processos;30;optativas;;EST773;nao;disciplina;nao
+ELT065;Laboratório de Instrumentação;30;optativas;;ELT128;nao;disciplina;nao
+ELT071;Domótica;30;optativas;;ELT008;nao;disciplina;nao
+ELT127;Automação em Tempo Real;60;optativas;;ELE631;nao;disciplina;nao
+ELT128;Instrumentação Industrial;60;optativas;;ELT136;nao;disciplina;nao
+ELT134;Laboratório de Arquitetura e Organização de Computadores;30;optativas;;ELT123;nao;disciplina;nao
+ELT135;Introdução ao Reconhecimento de Padrões;60;optativas;;MAT040 EST773;nao;disciplina;nao
+ELT137;Programação de Sistemas Embarcados;60;optativas;;ELT123;nao;disciplina;nao
+EMA058;Manutenção de Aeronaves II;60;optativas;;EMA263;nao;disciplina;nao
+EMA062;Manutenção de Aeronaves I;60;optativas;;EMA263;nao;disciplina;nao
+EMA083;Desenho Mecânico;45;optativas;;nenhum;nao;disciplina;nao
+EMA092;Metrologia;45;optativas;;EST773;nao;disciplina;nao
+EMA243;Projeto de Sistemas Aeroespaciais;75;optativas;;EMA062 ELT136;nao;disciplina;nao
+EMA251;Mecânica Orbital;60;optativas;;MAT040 FIS065;nao;disciplina;nao
+EMA263;Introdução à Engenharia Aeroespacial;60;optativas;;nenhum;nao;disciplina;nao
+EMC029;Seleção de Materiais;30;optativas;;EMT122;nao;disciplina;nao
+EMN014;Noções de Mineração;30;optativas;;nenhum;nao;disciplina;nao
+ENG110;Tópicos em Engenharia de Sistemas II;30;optativas;;nenhum;nao;disciplina;sim
+ENG119;Tópicos em Engenharia de Sistemas I;15;optativas;;nenhum;nao;disciplina;sim
+ENG120;Tópicos em Engenharia de Sistemas III;45;optativas;;nenhum;nao;disciplina;sim
+ENG121;Tópicos em Engenharia de Sistemas IV;60;optativas;;nenhum;nao;disciplina;sim
+ENU006;Fundamentos de Energia Nuclear;45;optativas;;nenhum;nao;disciplina;nao
+EPD043;Met. Técnicas de Desenvolv. do Produto;60;optativas;;EPD117;nao;disciplina;nao
+EPD048;Tópicos em Gestão da Produção;60;optativas;;nenhum;nao;disciplina;sim
+EPD073;Projeto do Produto;60;optativas;;EPD117;nao;disciplina;nao
+EPD080;Tópicos em Processos Discretos III;30;optativas;;nenhum;nao;disciplina;sim
+EPD116;Fundamentos de Engenharia de Produção;60;optativas;;nenhum;nao;disciplina;nao
+EST008;Pacotes Estatísticos;60;optativas;;EST773 DCC203;nao;disciplina;nao
+EST011;Estatística Multivariada;60;optativas;;EST035 MAT038;nao;disciplina;nao
+EST028;Probabilidade II;90;optativas;;MAT002 EST186;nao;disciplina;nao
+EST035;Análise de Regressão;60;optativas;;EST773 MAT038;nao;disciplina;nao
+EST038;Métodos Estatísticos de Previsão;60;optativas;;EST187;nao;disciplina;nao
+EST039;Processos Estocásticos;60;optativas;;EST028;nao;disciplina;nao
+EST079;Modelos Lineares Generalizados;60;optativas;;EST035 EST187;nao;disciplina;nao
+EST186;Probabilidade I;90;optativas;;EST773 MAT001;nao;disciplina;nao
+EST187;Inferência;90;optativas;;EST028;nao;disciplina;nao
+CAD004;Administração da Produção;60;gestao;;CAD103;nao;disciplina;nao
+CAD057;Logist.E Gerenc. de Cadeias Suprimento;60;gestao;;nenhum;nao;disciplina;nao
+CAD059;Empreendedorismo;60;gestao;;nenhum;nao;disciplina;nao
+CAD089;Gestao de Custos e Investimentos;60;gestao;;nenhum;nao;disciplina;nao
+CAD103;Administração TGA;60;gestao;;nenhum;nao;disciplina;nao
+CAD153;Administração de Custos;60;gestao;;CIC010;nao;disciplina;nao
+CAD163;Administração de Recursos Humanos;60;gestao;;nenhum;nao;disciplina;nao
+CAD167;Administração Financeira;60;gestao;;CIC010;nao;disciplina;nao
+CAD180;Planejamento e Controle Orcamentario;60;gestao;;CIC010;nao;disciplina;nao
+CAD189;Teoria da Administração;60;gestao;;nenhum;nao;disciplina;nao
+CIC010;Introdução à Contabilidade;60;gestao;;CAD103;nao;disciplina;nao
+CIC049;Matematica Financeira;60;gestao;;MAT038;nao;disciplina;nao
+CIC058;Analise de Custos;60;gestao;;nenhum;nao;disciplina;nao
+CIC079;Governanca Corporativa;60;gestao;;nenhum;nao;disciplina;nao
+DCC055;Empreendimentos em Informática;60;gestao;;nenhum;nao;disciplina;nao
+ECN075;Economia para Engenharia;30;gestao;;nenhum;nao;disciplina;nao
+EEE057;Laboratório de Empreendedorismo e Inovação;60;gestao;;nenhum;sim;disciplina;nao
+ENG115;Seminário em Gestão para Engenharia a;15;gestao;;nenhum;nao;disciplina;nao
+ENG116;Seminário em Gestão para Engenharia B;30;gestao;;nenhum;nao;disciplina;nao
+ENG117;Seminário em Gestão para Engenharia C;45;gestao;;nenhum;nao;disciplina;nao
+ENG118;Seminário em Gestão para Engenharia D;60;gestao;;nenhum;nao;disciplina;nao
+ENG216;Participação em Empresa Júnior I;15;gestao;;nenhum;sim;programa;nao
+ENG217;Participação em Empresa Júnior II;30;gestao;;nenhum;sim;programa;nao
+ENG218;Participação em Empresa Júnior III;45;gestao;;nenhum;sim;programa;nao
+EPD117;Organização Industrial para Engenharia;60;gestao;;nenhum;nao;disciplina;nao
+CAD048;Comportamento Humano Nas Organizacoes;60;humanidades;;nenhum;nao;disciplina;nao
+CIC033;Etica Geral e Profissional;30;humanidades;;nenhum;nao;disciplina;nao
+DCC636;Ética na Computação;30;humanidades;;nenhum;nao;disciplina;nao
+DCC637;Computação e Sociedade;30;humanidades;;nenhum;nao;disciplina;nao
+DCP021;Introdução a Teoria Democrática;60;humanidades;;nenhum;nao;disciplina;nao
+DCP023;Estado Moderno e Capitalismo;60;humanidades;;nenhum;nao;disciplina;nao
+DCP042;Politica,Economia e Sociedade no Brasil;60;humanidades;;nenhum;nao;disciplina;nao
+DIT001;Direito e Legislacao;30;humanidades;;nenhum;nao;disciplina;nao
+ECN052;História do Pensamento Econômico;60;humanidades;;nenhum;nao;disciplina;nao
+ECN206;Economia e Sociedade;60;humanidades;;nenhum;nao;disciplina;nao
+ECN252;Introdução às Relações Econômicas Internacionais;60;humanidades;;nenhum;nao;disciplina;nao
+ECN253;Introdução à Ciência Econômica;60;humanidades;;nenhum;nao;disciplina;nao
+ECN254;História do Sistema Econômico Internacional;60;humanidades;;nenhum;nao;disciplina;nao
+ECN255;História Econômica do Brasil B;30;humanidades;;nenhum;nao;disciplina;nao
+ENG101;Sem. de Etica e Legislação Profissional;15;humanidades;;nenhum;nao;disciplina;nao
+ENG289;Atividades Especiais em Humanidades I;15;humanidades;;nenhum;nao;programa;nao
+ENG290;Atividades Especiais em Humanidades II;30;humanidades;;nenhum;nao;programa;nao
+ENG291;Atividades Especiais em Humanidades III;45;humanidades;;nenhum;nao;programa;nao
+ENG292;Atividades Especiais em Humanidades IV;60;humanidades;;nenhum;nao;programa;nao
+ENG293;Participação em Eventos de Humanidades I;15;humanidades;;nenhum;nao;evento;nao
+EPD064;Tecnologia e Sociedade;60;humanidades;;nenhum;nao;disciplina;nao
+ESA020;Responsabilidade Social no Exercício da Engenharia;30;humanidades;;nenhum;nao;disciplina;nao
+FIL028;Introdução a Filosofia: Ética;60;humanidades;;nenhum;nao;disciplina;nao
+FIL029;Intr. a Filosofia:Fil da Cien e Epistem.;60;humanidades;;nenhum;nao;disciplina;nao
+FIL030;Introdução a Filosofia: Estética;60;humanidades;;nenhum;nao;disciplina;nao
+HIS039;Introdução a História da Cultura;60;humanidades;;nenhum;nao;disciplina;nao
+INU011;Relações Internacionais e Meio Ambiente;30;humanidades;;nenhum;nao;disciplina;nao
+POP005;Introdução à Demografia;60;humanidades;;nenhum;nao;disciplina;nao
+PSI601;Psicologia Social I;60;humanidades;;nenhum;nao;disciplina;nao
+PSI612;Psicologia Social II;60;humanidades;;PSI601;nao;disciplina;nao
+SOA048;Fundamentos de Analise Sociologica;60;humanidades;;nenhum;nao;disciplina;nao
+SOA050;Modernidade e Mudanca Social;60;humanidades;;nenhum;nao;disciplina;nao
+SOA168;Antropologia Cultural;60;humanidades;;nenhum;nao;disciplina;nao
+ENG277;Atividades Especiais em Comunicação e Expressão I;15;comunicacao;;nenhum;nao;programa;nao
+ENG278;Atividades Especiais em Comunicação e Expressão II;30;comunicacao;;nenhum;nao;programa;nao
+ENG279;Atividades Especiais em Língua Estrangeira I;15;comunicacao;;nenhum;nao;programa;nao
+ENG280;Atividades Especiais em Língua Estrangeira II;30;comunicacao;;nenhum;nao;programa;nao
+ENG285;Atividades Especiais em Comunicação e Expressão III;45;comunicacao;;nenhum;nao;programa;nao
+ENG286;Atividades Especiais em Comunicação e Expressão IV;60;comunicacao;;nenhum;nao;programa;nao
+ENG287;Atividades Especiais em Língua Estrangeira III;45;comunicacao;;nenhum;nao;programa;nao
+ENG288;Atividades Especiais em Língua Estrangeira IV;60;comunicacao;;nenhum;nao;programa;nao
+LET223;Fundamentos de LIBRAS;60;comunicacao;;nenhum;nao;disciplina;nao
+UNI001;Inglês Instrumental I;60;comunicacao;;nenhum;nao;disciplina;nao
+ENG213;Participação em Equipe de Competição I;15;lideranca;;nenhum;sim;projeto;nao
+ENG214;Participação em Equipe de Competição II;30;lideranca;;nenhum;sim;projeto;nao
+ENG215;Participação em Equipe de Competição III;45;lideranca;;nenhum;sim;projeto;nao
+ENG233;Organização de Evento Interno I;15;lideranca;;nenhum;nao;evento;nao
+ENG234;Organização de Evento Interno II;30;lideranca;;nenhum;nao;evento;nao
+ENG235;Organização de Evento Interno III;45;lideranca;;nenhum;nao;evento;nao
+ENG236;Organização de Evento Interno IV;60;lideranca;;nenhum;nao;evento;nao
+ENG237;Organização de Evento Externo I;15;lideranca;;nenhum;sim;evento;nao
+ENG238;Organização de Evento Externo II;30;lideranca;;nenhum;sim;evento;nao
+ENG239;Organização de Evento Externo III;45;lideranca;;nenhum;sim;evento;nao
+ENG240;Organização de Evento Externo IV;60;lideranca;;nenhum;sim;evento;nao
+ENG241;Participação em Associação Estudantil I;15;lideranca;;nenhum;nao;programa;nao
+ENG242;Participação em Associação Estudantil II;30;lideranca;;nenhum;nao;programa;nao
+ENG243;Representação em Órgão Colegiado I;15;lideranca;;nenhum;nao;programa;nao
+ENG244;Representação em Órgão Colegiado II;30;lideranca;;nenhum;nao;programa;nao
+ENG265;Atuação Coletiva I;15;lideranca;;nenhum;nao;programa;nao
+ENG266;Atuação Coletiva II;30;lideranca;;nenhum;nao;programa;nao
+ENG267;Atuação Coletiva de Extensão I;15;lideranca;;nenhum;sim;programa;nao
+ENG268;Atuação Coletiva de Extensão II;30;lideranca;;nenhum;sim;programa;nao
+ENG281;Atuação Coletiva III;45;lideranca;;nenhum;nao;programa;nao
+ENG282;Atuação Coletiva IV;60;lideranca;;nenhum;nao;programa;nao
+ENG283;Atuação Coletiva de Extensão III;45;lideranca;;nenhum;sim;programa;nao
+ENG284;Atuação Coletiva de Extensão IV;60;lideranca;;nenhum;sim;programa;nao
+ENG219;Voluntariado junto à Sociedade I;15;responsabilidade-social;;nenhum;sim;programa;nao
+ENG220;Voluntariado junto à Sociedade II;30;responsabilidade-social;;nenhum;sim;programa;nao
+ENG221;Voluntariado junto à Sociedade III;45;responsabilidade-social;;nenhum;sim;programa;nao
+ENG269;Atividades Especiais em Humanidades de Extensão I;15;responsabilidade-social;;nenhum;sim;programa;nao
+ENG270;Atividades Especiais em Humanidades de Extensão II;30;responsabilidade-social;;nenhum;sim;programa;nao
+ENG271;Atividades Especiais em Humanidades de Extensão III;45;responsabilidade-social;;nenhum;sim;programa;nao
+ENG272;Atividades Especiais em Humanidades de Extensão IV;60;responsabilidade-social;;nenhum;sim;programa;nao
+ESA021;Internato Acadêmico Transdisciplinar;60;responsabilidade-social;;ESA020;sim;disciplina;nao
+ENG201;Iniciação à Pesquisa I;15;aacc;;nenhum;nao;projeto;nao
+ENG202;Iniciação à Pesquisa II;30;aacc;;nenhum;nao;projeto;nao
+ENG203;Iniciação à Pesquisa III;45;aacc;;nenhum;nao;projeto;nao
+ENG204;Iniciação à Docência I;15;aacc;;nenhum;nao;projeto;nao
+ENG205;Iniciação à Docência II;30;aacc;;nenhum;nao;projeto;nao
+ENG206;Iniciação à Docência III;45;aacc;;nenhum;nao;projeto;nao
+ENG207;Monitoria ou Tutoria I;15;aacc;;nenhum;nao;projeto;nao
+ENG208;Monitoria ou Tutoria II;30;aacc;;nenhum;nao;projeto;nao
+ENG209;Monitoria ou Tutoria III;45;aacc;;nenhum;nao;projeto;nao
+ENG210;Iniciação à Extensão I;15;aacc;;nenhum;sim;projeto;nao
+ENG211;Iniciação à Extensão II;30;aacc;;nenhum;sim;projeto;nao
+ENG212;Iniciação à Extensão III;45;aacc;;nenhum;sim;projeto;nao
+ENG222;Publicação I;15;aacc;;nenhum;nao;projeto;nao
+ENG223;Publicação II;30;aacc;;nenhum;nao;projeto;nao
+ENG224;Publicação III;45;aacc;;nenhum;nao;projeto;nao
+ENG225;Participação em Evento Presencial I;15;aacc;;nenhum;nao;evento;nao
+ENG226;Participação em Evento Presencial II;30;aacc;;nenhum;nao;evento;nao
+ENG227;Participação em Evento Presencial III;45;aacc;;nenhum;nao;evento;nao
+ENG228;Participação em Evento Presencial IV;60;aacc;;nenhum;nao;evento;nao
+ENG229;Participação em Evento a Distância I;15;aacc;;nenhum;nao;evento;nao
+ENG230;Participação em Evento a Distância II;30;aacc;;nenhum;nao;evento;nao
+ENG245;Curso Complementar Presencial I;15;aacc;;nenhum;nao;evento;nao
+ENG246;Curso Complementar Presencial II;30;aacc;;nenhum;nao;evento;nao
+ENG247;Curso Complementar Presencial III;45;aacc;;nenhum;nao;evento;nao
+ENG248;Curso Complementar Presencial IV;60;aacc;;nenhum;nao;evento;nao
+ENG249;Curso Complementar a Distância I;15;aacc;;nenhum;nao;evento;nao
+ENG250;Curso Complementar a Distância II;30;aacc;;nenhum;nao;evento;nao
+ENG253;Projeto de Experiência Técnica Complementar I;15;aacc;;nenhum;sim;projeto;nao
+ENG254;Projeto de Experiência Técnica Complementar II;30;aacc;;nenhum;sim;projeto;nao
+ENG255;Vivência Profissional Complementar I;15;aacc;;nenhum;sim;estagio;nao
+ENG256;Vivência Profissional Complementar II;30;aacc;;nenhum;sim;estagio;nao
+ENG261;Estagio Não Obrigatório I;15;aacc;;nenhum;nao;estagio;nao
+ENG262;Estagio Não Obrigatório II;30;aacc;;nenhum;nao;estagio;nao
+ENG192;Tópicos em Formação Avançada I;15;nucleo-avancado;;nenhum;nao;disciplina;sim
+ENG193;Tópicos em Formação Avançada II;30;nucleo-avancado;;nenhum;nao;disciplina;sim
+ENG194;Tópicos em Formação Avançada III;45;nucleo-avancado;;nenhum;nao;disciplina;sim
+ENG195;Tópicos em Formação Avançada IV;60;nucleo-avancado;;nenhum;nao;disciplina;sim

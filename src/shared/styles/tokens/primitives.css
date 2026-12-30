@@ -1,0 +1,16 @@
+/* The palette. Components never use these directly, only the semantic tokens. */
+:root {
+  --red-50: #fdecef;
+  --red-600: #c8102e;
+  --red-700: #a30d25;
+  --orange-600: #c2410c;
+  --orange-100: #ffedd5;
+  --green-700: #15803d;
+  --ink-900: #141414;
+  --white: #ffffff;
+  --gray-50: #f5f4f4;
+  --gray-100: #eceaea;
+  --gray-200: #e2dfdf;
+  --gray-400: #a19b9b;
+  --gray-600: #625e5e;
+}

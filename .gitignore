@@ -1,0 +1,15 @@
+node_modules/
+.env*
+# O build embute os dados de dados/, inclusive os pessoais
+dist/
+
+# Histórico, notas, plano pessoal e turmas ofertadas (uso restrito da UFMG)
+dados/pessoal/
+# Páginas do SIGA, documentos baixados e wireframes (têm dados pessoais)
+docs/pdfs/
+docs/wireframes.html
+
+# Backups e planilhas baixados do app, se forem salvos aqui dentro
+my-plan-*.json
+/*.csv
+/*.xlsx

@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+
+  --brand: var(--red-600);
+  --brand-foreground: var(--white);
+  --brand-soft: var(--red-50);
+  --brand-soft-foreground: var(--red-700);
+
+  --background: var(--gray-50);
+  --foreground: var(--ink-900);
+  --card: var(--white);
+  --card-foreground: var(--ink-900);
+  --popover: var(--white);
+  --popover-foreground: var(--ink-900);
+  --primary: var(--red-600);
+  --primary-foreground: var(--white);
+  --secondary: var(--gray-100);
+  --secondary-foreground: var(--ink-900);
+  --muted: var(--gray-100);
+  --muted-foreground: var(--gray-600);
+  --accent: var(--gray-100);
+  --accent-foreground: var(--ink-900);
+  --border: var(--gray-200);
+  --input: var(--gray-200);
+  --ring: var(--red-600);
+  --arrow: var(--gray-400);
+  --destructive: var(--red-700);
+  --warning: var(--orange-600);
+  --warning-soft: var(--orange-100);
+  --success: var(--green-700);
+
+  /* Overridden at runtime by the preferences */
+  --kind-required: #c8102e;
+  --kind-elective: #1b5a8c;
+  --kind-extra: #dba400;
+  --kind-humanities: #7a4ba8;
+  --kind-extracurricular: #8c8787;
+  --tone-high: #e2f5e8;
+  --tone-passed: #aedabd;
+  --tone-failed: #f9cfa4;
+  --tone-exempt: #e9e7e7;
+  --tone-planned: #ffffff;
+}

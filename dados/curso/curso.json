@@ -1,0 +1,26 @@
+{
+  "nome": "Engenharia de Sistemas",
+  "instituicao": "UFMG",
+  "curriculo": "N-20242",
+  "percurso": "R-01",
+  "horasTotais": 3600,
+  "semestresPadrao": 12,
+  "horasPorSemestre": {
+    "min": 180,
+    "max": 420,
+    "maxComEstagio": 480
+  },
+  "horasExtensaoMin": 360,
+  "notaMinima": 60,
+  "gruposSomados": [
+    {
+      "grupos": [
+        "optativas",
+        "aacc",
+        "nucleo-avancado"
+      ],
+      "horas": 555
+    }
+  ],
+  "semestresMaximo": 18
+}

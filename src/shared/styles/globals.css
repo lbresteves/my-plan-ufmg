@@ -1,0 +1,23 @@
+/*
+ * Design tokens. Subject and grade colors are only the starting point:
+ * the ones chosen in Configurações override them at runtime (features/Course).
+ */
+
+@import '@fontsource-variable/ubuntu-sans';
+@import './tokens/primitives.css';
+@import './tokens/light.css';
+@import './tokens/theme.css';
+
+/* No dark theme yet; keeps the dark: classes from following the system theme */
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+}

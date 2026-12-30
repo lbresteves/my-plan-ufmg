@@ -1,0 +1,11 @@
+﻿id;nome;tipo;horas_min;horas_max
+obrigatorias;Obrigatórias;obrigatoria;2460;2460
+estagio;Estágio obrigatório;obrigatoria;165;165
+optativas;Optativas do Núcleo Específico;optativa;375;555
+aacc;Atividades Complementares (AACC);horas-extras;0;180
+nucleo-avancado;Núcleo Avançado (pós);optativa;0;180
+gestao;Gestão, Empreendedorismo e Inovação;optativa;120;120
+humanidades;Fundamentos das Humanidades (Núcleo Geral);humanidades;120;120
+comunicacao;Comunicação, Linguagens e Narrativas;humanidades;60;60
+lideranca;Liderança e Relacionamento Interpessoal;horas-extras;60;60
+responsabilidade-social;Responsabilidade Social;horas-extras;60;60
